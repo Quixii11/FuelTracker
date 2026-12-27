@@ -1,0 +1,34 @@
+build/
+cmake-build-*/
+.vs/
+.idea/
+*.user
+
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+# Qt Creator local settings
+.qtcreator/
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# VS Code
+.vscode/
